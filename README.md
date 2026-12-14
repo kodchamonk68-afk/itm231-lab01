@@ -102,7 +102,7 @@
 
 ### 3.1 ผลการเปิดบริการ
 
-![XAMPP Control Panel ที่ Apache และ MySQL เป็นสีเขียว](images/p3-xampp.png)
+![XAMPP Control Panel ที่ Apache และ MySQL เป็นสีเขียว](img/xampp.png)
 
 | รายการ | ผลที่ได้ |
 |--------|---------|
@@ -171,7 +171,7 @@ $price = 65;
 
 ### 5.3 ผลลัพธ์
 
-![หน้า shop.php ที่แสดงผลถูกต้อง](images/p5-shop.png)
+![หน้า shop.php ที่แสดงผลถูกต้อง](img/shop.png)
 
 - [x ] View page source แล้วไม่พบโค้ด PHP
 - [x ] commit และ push shop.php ขึ้น Repository แล้ว
